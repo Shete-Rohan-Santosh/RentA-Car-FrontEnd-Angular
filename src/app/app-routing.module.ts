@@ -20,6 +20,7 @@ import { LoginGuard } from './guards/login.guard';
 import { HomeComponent } from './components/home/home/home.component';
 import { UserComponent } from './components/auth/user-profil/user-profil.component';
 import { UsereditComponent } from './components/auth/user-profil/useredit/useredit.component';
+import { ExportReportComponent } from './export-report/export-report.component';
 
 
 const routes: Routes = [
@@ -36,6 +37,7 @@ const routes: Routes = [
   {path:"creditcard/:rental", component:CreditCardComponent},
   {path:"login",component:LoginComponent},
   {path:"register",component:RegisterComponent},
+  {path:"export-report",component:ExportReportComponent},
 
   {path:"user",component:UserComponent,
   children:[
